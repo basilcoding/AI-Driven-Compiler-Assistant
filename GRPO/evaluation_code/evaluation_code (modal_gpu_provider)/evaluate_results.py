@@ -222,5 +222,6 @@ if __name__ == "__main__":
 #   grpo_trained_model strictly better on: 782 files
 #   Tie (same instruction count):       754 files
 
-# ⚠️ CONCLUSION: grpo_trained_model is the winner!
+# CONCLUSION: grpo_trained_model is the winner!
 # ======================================================================
+
